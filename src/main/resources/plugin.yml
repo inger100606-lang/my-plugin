@@ -1,0 +1,8 @@
+name: CustomServerPlugin
+version: 1.0.0
+main: com.example.customplugin.CustomServerPlugin
+api-version: '1.21'
+commands:
+  청크구매:
+    description: 다이아몬드 32개로 현재 청크를 구매합니다.
+    usage: /청크구매
